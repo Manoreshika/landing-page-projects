@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Professional landing page project demonstrating HTML, CSS, and JavaScript.">
+    <meta name="keywords" content="HTML,CSS,JavaScript,Landing Page,Portfolio">
+    
+    <!-- Open Graph for social sharing -->
+    <meta property="og:title" content="Professional Landing Page">
+    <meta property="og:description" content="A responsive landing page built with HTML, CSS, and JavaScript.">
+    <meta property="og:image" content="https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=600">
+    <meta property="og:type" content="website">
+
+    <title>Professional Landing Page</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Header / Navigation -->
+<header>
+    <h1>My Landing Page</h1>
+    <nav>
+        <a href="#home" class="nav-link active">Home</a>
+        <a href="#features" class="nav-link">Features</a>
+        <a href="#about" class="nav-link">About</a>
+        <a href="#contact" class="nav-link">Contact</a>
+    </nav>
+</header>
+
+<main>
+    <!-- Home Section -->
+    <section class="main section" id="home">
+        <h2>Welcome to My Website</h2>
+        <p>Create beautiful web pages using HTML, CSS, and JavaScript.</p>
+        <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=600" alt="Website workspace image">
+        <br><br>
+        <button id="learnBtn" aria-label="Learn more about features">Learn More</button>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features section" id="features">
+        <div class="box">
+            <h3>Fast</h3>
+            <p>Quick loading and simple design.</p>
+        </div>
+        <div class="box">
+            <h3>Modern</h3>
+            <p>Clean and attractive layout.</p>
+        </div>
+        <div class="box">
+            <h3>Responsive</h3>
+            <p>Works on mobile and desktop.</p>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about section" id="about">
+        <h2>About This Project</h2>
+        <p>This landing page demonstrates responsive design, smooth scrolling, and interactive JavaScript features.</p>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact-form section" id="contact">
+        <h2>Contact Us</h2>
+        <form id="contactForm">
+            <input type="text" name="name" placeholder="Your Name" required aria-label="Your Name">
+            <input type="email" name="email" placeholder="Your Email" required aria-label="Your Email">
+            <textarea name="message" placeholder="Your Message" rows="5" required aria-label="Your Message"></textarea>
+            <button type="submit">Send Message</button>
+        </form>
+        <p id="message" aria-live="polite"></p>
+    </section>
+</main>
+
+<!-- Scroll to top button -->
+<button id="scrollTopBtn" title="Go to top" aria-label="Scroll to top">↑</button>
+
+<!-- Footer -->
+<footer>
+    <p>© 2026 My Landing Page | Email: <a href="mailto:mylandingpage@email.com">mylandingpage@email.com</a></p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
